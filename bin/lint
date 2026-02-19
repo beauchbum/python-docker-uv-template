@@ -1,0 +1,3 @@
+#!/bin/bash
+# Runs the linting tools and modifies files in place so they comply
+uv run ruff check --fix .

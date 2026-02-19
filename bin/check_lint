@@ -1,0 +1,5 @@
+#!/bin/bash
+# Runs the linting tools in their 'check-only' modes
+# Will return errors if files don't pass but won't modify the files
+echo "Running ruff"
+uv run ruff check .
